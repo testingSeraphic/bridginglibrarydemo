@@ -17,3 +17,5 @@
 .cxx
 local.properties
 /bridginglibrarydemo/build/
+config.bat
+node_modules
